@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my first page</title>
+</head>
+<body>
+    <!-- it is unorder list -->
+     <ul>
+        <Li>mango</Li>
+        <li>apple</li>
+        <li>litchi</li>
+     </ul> 
+ <hr>    
+    <!-- it is order list  -->
+     <ol>
+        <li>mango</li>
+        <ol>
+            <li>colour : green</li>
+            <li>session: summer</li>
+        </ol>
+        <li>apple</li>
+        <ol>
+            <li>colour : red</li>
+            <li>session: winter</li>
+        </ol>
+     </ol>
+  <hr>  
+<!-- for table (note=tr use krna hai td or th dono ke liye kyuki vo bta rgha hai naa row me jaa kr ye display krao)-->
+  <table>
+<thead>
+    <caption>student data</caption>
+    <tr>
+        <th>name</th>
+        <th>roll.no</th>
+    </tr>
+</thead>
+
+<tbody>
+    <tr>
+        <td>wafi </td>
+        <td>325</td>
+    </tr>
+
+    <tr>
+        <td>vaibhav </td>
+        <td>326</td>
+    </tr>
+</tbody>    
+  </table>
+ <hr>
+  <!--ab form bharne vala sikhna hai  -->
+
+  <form action="action.php">
+    <input type="text" placeholder="user id">
+    <input type="password" placeholder="password">
+  </form>
+  <!-- vahi hai bs kuch best krne ke liye -->
+   <form action="action.php">
+  <pre>username : <input type="text" placeholder="user id"><br>
+password : <input type="password" placeholder="password"></pr> 
+
+<!-- ab hum label padhenge -->
+<input type="radio" value="class xI" name="class">class xI
+<input type="radio" value="class xII" name="class">class xII
+  </form> 
+<hr>
+  <!-- ab label ka use krke dekenege yahi same chiz  -->
+<label for="101">
+  <input type="radio" value="class xI" name="class"  id="101">class xI
+</label>
+<label for="102">
+  <input type="radio" value="class xI" name="class"  id="102">class xI
+</label>
+<hr>
+<!-- ab hum checkbox use lkre ge label ke dar pr taki multiple select ho jaae ok -->
+ <h4> select you 12 subject</h4>
+<label for="math">
+  <input type="checkbox" value="math" name="subject" >math
+</label>
+<label for="physics">
+  <input type="checkbox" value="physics" name="subject" >physics
+</label>
+<label for="chemistry">
+  <input type="checkbox" value="chemistry" name="subject" >chemistry
+</label>
+<label for="english">
+  <input type="checkbox" value="english" name="subject" >english
+</label>
+<!-- ye fedback ke liye hai -->
+<textarea name="feedback" placeholder="please give your feedback here"></textarea>
+<!-- ab select krne ke liye -->
+ <select>
+  <option value="delhi">delhi</option>
+  <option value="allahabad">allahabad</option>
+  <option value="mumbai">mumbai</option>
+  <option value="luckhnow">luckhnow</option>
+ </select>
+ <!-- for submit -->
+  <input type="submit" value ="submi">    
+
+</body>
+</html>
